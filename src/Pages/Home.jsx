@@ -55,8 +55,8 @@ function Home() {
     <>
       <section className="min-h-screen bg-gray-50">
         {/* Hero Header */}
-        <header className="bg-[#F2EBD9] flex flex-col md:flex-row items-stretch min-h-[500px] md:min-h-[600px] overflow-hidden">
-          <div className="flex-1 order-2 md:order-1 text-center md:text-left fade-in-left p-4 sm:p-6 md:p-8 flex flex-col justify-center -mt-18">
+        <header className="bg-[#F2EBD9] flex flex-col md:flex-row items-stretch min-h-[500px] md:min-h-[600px] overflow-hidden pt-5">
+          <div className="flex-1 order-2 md:order-1 text-center md:text-left fade-in-left p-4 sm:p-6 md:p-8 flex flex-col justify-center ">
             <h1 className="text-[#6B856C] text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-4 sm:mb-6 leading-tight">
               Are you looking for <span className="text-[#325141]">Cleaners</span> for your home
             </h1>
@@ -71,7 +71,7 @@ function Home() {
             <img
               src={Cleaner}
               alt="A picture of a Cleaner"
-              className="w-full h-full object-contain object-bottom md:object-right-bottom max-w-none"
+              className="w-full h-full object-cover object-center md:object-scale-down max-w-none"
               style={{minHeight: '100px'}}
             />
           </div>
