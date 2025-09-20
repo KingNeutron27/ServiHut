@@ -1,0 +1,258 @@
+/* Main container styles */
+main {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #fcf8ef;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 20px;
+}
+
+/* Auth card container */
+.auth-card {
+  background-color: #F2EBD9; 
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+  min-height: 50vh;
+  display: flex;
+  place-items: center;
+  flex-direction: column;
+  padding: 30px 25px;
+  min-width: 45%;
+  max-width: 500px;
+  border-radius: 12px;
+}
+
+.auth-card.compact {
+  min-height: 70vh;
+}
+
+/* Header section */
+.auth-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.auth-title {
+  margin-bottom: 0px;
+  color: #325141;
+  font-size: 2.5rem;
+  font-weight: 500;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.auth-title.compact {
+  font-size: 1.8rem;
+}
+
+.auth-subtitle {
+  font-size: 0.9rem;
+  color: #315040;
+  margin-top: 8px;
+  text-align: center;
+}
+
+.auth-link {
+  font-weight: bold;
+  text-decoration: none;
+  color: #315040;
+  transition: all 0.2s ease;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+  color: #B9684B;
+}
+
+/* User type toggle */
+.user-type-toggle {
+  background-color: #fff;
+  border-radius: 24px;
+  width: 100%;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4px;
+  gap: 4px;
+  margin: 15px 0;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.toggle-btn {
+  background-color: transparent;
+  color: #315040;
+  padding: 12px 16px;
+  width: 48%;
+  cursor: pointer;
+  border-radius: 20px;
+  border: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn:hover {
+  background-color: rgba(49, 80, 64, 0.1);
+}
+
+.toggle-btn.active {
+  background-color: #325141;
+  color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Form container */
+.form-container {
+  width: 85%;
+  margin: 10px 0;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Input group for better organization */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-label {
+  font-size: 0.85rem;
+  color: #315040;
+  font-weight: 500;
+  margin-left: 4px;
+}
+
+.form-input {
+  padding: 14px 18px;
+  border: 1px solid rgba(49, 80, 64, 0.2);
+  color: #333;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  width: 100%;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+  background-color: #fff;
+}
+
+.form-input::placeholder {
+  color: #9c9c9c;
+}
+
+.form-input:focus {
+  outline: none;
+  border: 2px solid #315040;
+  box-shadow: 0 0 0 3px rgba(49, 80, 64, 0.1);
+}
+
+/* Checkbox and terms */
+.checkbox-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 10px 0;
+  font-size: 0.85rem;
+  color: #315040;
+  line-height: 1.4;
+}
+
+.checkbox-container input[type="checkbox"] {
+  margin-top: 2px;
+  accent-color: #325141;
+}
+
+.terms-link {
+  font-weight: bold;
+  color: #315040;
+  text-decoration: none;
+}
+
+.terms-link:hover {
+  color: #B9684B;
+  text-decoration: underline;
+}
+
+/* Submit button */
+.submit-btn {
+  padding: 14px 20px;
+  background-color: #B9684B;
+  border-radius: 8px;
+  color: #F2EBD9;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background-color: #a04b2c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(185, 104, 75, 0.3);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+/* Responsive design */
+@media (max-width: 800px) {
+  main {
+    padding: 15px;
+  }
+  
+  .auth-card {
+    min-width: 90%;
+    padding: 25px 20px;
+  }
+  
+  .form-container {
+    width: 95%;
+  }
+  
+  .user-type-toggle {
+    width: 85%;
+  }
+  
+  .toggle-btn {
+    font-size: 0.85rem;
+    padding: 10px 12px;
+  }
+  
+  .auth-title {
+    font-size: 2rem;
+  }
+  
+  .auth-title.compact {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    min-width: 95%;
+    padding: 20px 15px;
+  }
+  
+  .auth-title {
+    font-size: 1.8rem;
+  }
+  
+  .auth-title.compact {
+    font-size: 1.4rem;
+  }
+  
+  .user-type-toggle {
+    width: 100%;
+  }
+}
