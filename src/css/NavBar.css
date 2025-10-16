@@ -16,12 +16,16 @@
 
 /* ===== LOGO STYLES ===== */
 .logo h1 {
-  font-size: 1.3rem;
+  font-size: 2rem;
   margin: 0;
-  color: #333;
+  color: #a4a4a4;
   font-weight: 700;
   letter-spacing: -0.5px;
   cursor: pointer;
+}
+
+.logo h1 span {
+  color: #118e34;
 }
 
 /* ===== SEARCH AND LINKS CONTAINER ===== */

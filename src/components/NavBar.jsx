@@ -117,7 +117,7 @@ function NavBar() {
   return (
     <nav className="navbar">
       <div className="logo">
-        <h1 onClick={() =>navigate('/') }>BrandName</h1>
+        <h1 onClick={() =>navigate('/') }>Servi<span>Hut</span></h1>
       </div>
       
       <div className={`search-and-links-container ${isMobileMenuOpen ? 'active' : ''}`}>
